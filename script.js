@@ -186,14 +186,19 @@ const svg = `
 
 scene.innerHTML = svg;
 
-for (let i = 0; i < 25; i++) {
-  const star = document.createElement("span");
-  star.className = "star";
-  star.textContent = "✦";
-  star.style.left = Math.random() * 100 + "%";
-  star.style.top = Math.random() * 100 + "%";
-  star.style.animationDelay = Math.random() * 2 + "s";
-  stars.appendChild(star);
+
+const decorations = ["🎄", "♡", "🎄", "♥"];
+
+for (let i = 0; i < 12; i++) {
+  const item = document.createElement("span");
+  item.className = "star";
+  item.textContent = decorations[i % decorations.length];
+  item.style.left = Math.random() * 100 + "%";
+  item.style.top = Math.random() * 100 + "%";
+  item.style.animationDelay = Math.random() * 3 + "s";
+  item.style.fontSize = (13 + Math.random() * 5) + "px";
+  item.style.opacity = "0.65";
+  stars.appendChild(item);
 }
 
 function playMusic() {
