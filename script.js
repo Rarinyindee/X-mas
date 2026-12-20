@@ -187,7 +187,7 @@ const svg = `
 scene.innerHTML = svg;
 
 
-const decorations = ["🎄", "♡", "🎄", "♥"];
+const decorations = ["⛄️","♥","♡", "🎄", "♥"];
 
 for (let i = 0; i < 12; i++) {
   const item = document.createElement("span");
